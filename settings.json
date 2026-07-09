@@ -6,7 +6,7 @@
     "type": "offline"
   },
   "server": {
-    "ip": " DIscoRD_boys.aternos.me",
+    "ip": "DIscoRD_boys.aternos.me:41470",
     "port": 41470,
     "version": "1.20.1",
     "try-creative": false
